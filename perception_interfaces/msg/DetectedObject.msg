@@ -1,0 +1,4 @@
+string class_name
+float32 distance
+float32 bbox_center_x
+float32 bbox_center_y
